@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barnabas Dental Clinic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>Barnabas Dental Clinic</h1>
+        <p>Your smile, our priority</p>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="card">
+        <h2>Clinic Calendar</h2>
+        <div id="calendarView" class="calendar-card"></div>
+    </section>
+
+    <section class="card">
+        <h2>Book Appointment</h2>
+        <form id="appointmentForm" class="form">
+            <input type="text" id="nameInput" placeholder="Full Name" required>
+            <input type="number" id="ageInput" placeholder="Age" required>
+            <input type="text" id="contactInput" placeholder="Contact Number" required>
+
+            <select id="serviceInput" required>
+                <option value="">Select Service</option>
+                <option value="Cleaning">Cleaning</option>
+                <option value="Consultation">Consultation</option>
+                <option value="Extraction">Extraction</option>
+                <option value="Braces">Braces</option>
+            </select>
+
+            <input type="date" id="dateInput" required>
+            <input type="time" id="timeInput" required>
+
+            <button type="submit" class="primary-btn">Reserve Appointment</button>
+        </form>
+        <p id="message" class="message"></p>
+    </section>
+
+    <section class="card center">
+        <a href="admin.html" class="secondary-btn">Go to Admin Panel</a>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Barnabas Dental Clinic. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Barnabas Dental Clinic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>Admin Dashboard</h1>
+        <p>Manage Appointments and Clinic Data</p>
+    </div>
+</header>
+
+<main class="container">
+    <div class="card" id="loginSection">
+        <h2>Admin Login</h2>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="login()" class="primary-btn">Login</button>
+    </div>
+
+    <div id="dashboard" style="display:none;">
+        <nav class="admin-nav">
+            <button onclick="showSection('appointments')">Appointments</button>
+            <button onclick="showSection('calendar')">Calendar</button>
+            <button onclick="showSection('logs')">Activity Logs</button>
+            <button onclick="showSection('daily')">Daily Report</button>
+            <button onclick="showSection('financial')">Financial Report</button>
+            <button onclick="logout()">Logout</button>
+            <button onclick="goHome()">Homepage</button>
+        </nav>
+
+        <section id="appointmentsSection" class="card"></section>
+        <section id="calendarSection" class="card" style="display:none;"></section>
+        <section id="logsSection" class="card" style="display:none;"></section>
+        <section id="dailySection" class="card" style="display:none;"></section>
+        <section id="financialSection" style="display:none;"></section>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2026 Barnabas Dental Clinic. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
